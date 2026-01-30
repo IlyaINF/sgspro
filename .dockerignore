@@ -1,0 +1,45 @@
+# Git
+.git
+.gitignore
+
+# Node
+node_modules
+npm-debug.log
+
+# Next.js
+.next
+out
+.vercel
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+coverage
+.nyc_output
+
+# Logs
+*.log
+logs
+
+# Documentation (optional)
+*.md
+!README.md
+
+# Misc
+uploads
+.cache
+tmp
+temp
